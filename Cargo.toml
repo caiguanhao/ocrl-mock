@@ -1,0 +1,18 @@
+[package]
+name = "ocrl-mock"
+version = "0.1.0"
+edition = "2021"
+description = "Mock C ABI library for OCRL (Octopus Card Reader Library) - provides test implementations for payment terminal integration"
+license = "MIT"
+repository = "https://github.com/caiguanhao/ocrl-mock"
+keywords = ["mock", "testing", "c-abi", "ffi", "payment"]
+categories = ["simulation", "api-bindings"]
+authors = ["Cai Guanhao <caiguanhao@gmail.com>"]
+
+[lib]
+name = "ocrl"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
